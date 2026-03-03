@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" class="h-full">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MD Design</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{font-family:'Outfit',sans-serif}
+
+.gradient-bg{background-color:#000000;}
+.avatar-ring{background:#fff;padding:1px;box-shadow:0 0 18px rgba(0,0,0,.8);}
+.floating{animation:float 6s ease-in-out infinite;}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+.link-card{backdrop-filter:blur(14px);transition:all .25s ease;}
+.link-card:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 10px 30px rgba(0,0,0,.4);} 
+.link-card:active{transform:scale(.97);} 
+
+.fade-in{opacity:0;transform:translateY(20px);animation:fadeUp .7s forwards;}
+@keyframes fadeUp{to{opacity:1;transform:translateY(0);}}
+
+.stagger-1{animation-delay:.1s}
+.stagger-2{animation-delay:.2s}
+.stagger-3{animation-delay:.3s}
+.stagger-4{animation-delay:.4s}
+</style>
+</head>
+<body class="h-full gradient-bg text-white">
+<div class="min-h-full flex flex-col items-center px-6 py-12 max-w-md mx-auto">
+
+  <div class="avatar-ring rounded-full floating fade-in mb-6">
+    <div class="w-28 h-28 rounded-full overflow-hidden bg-black">
+      <img src="MD.png" class="w-full h-full object-cover" alt="MD Logo">
+    </div>
+  </div>
+
+  <h1 class="text-3xl font-bold mb-2 fade-in stagger-1 text-center">MD Design</h1>
+  <p class="text-center mb-8 opacity-80 fade-in stagger-2 max-w-xs">Welcome to MD Design</p>
+
+  <div class="w-full space-y-4">
+
+    <a href="https://www.tiktok.com/@mddesign__?_r=1&_t=ZS-94Nan4MNCdB" target="_blank"
+       class="link-card flex items-center gap-4 p-4 rounded-2xl fade-in stagger-1 bg-white/10 border border-white/10">
+      <svg class="w-10 h-10" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.245V2h-3.445v13.672a2.896 2.896 0 0 1-5.201 1.743l-.002-.001.002.001a2.895 2.895 0 0 1 3.183-4.51v-3.5a6.329 6.329 0 0 0-5.394 10.692 6.33 6.33 0 0 0 10.857-4.424V8.687a8.182 8.182 0 0 0 4.773 1.526V6.79a4.831 4.831 0 0 1-1.003-.104z"/>
+      </svg>
+      <div class="flex-1 text-left">
+        <div class="font-semibold">TikTok</div>
+        <div class="text-sm opacity-70">Follow our profile</div>
+      </div>
+      <div class="opacity-50">›</div>
+    </a>
+
+    <a href="https://t.me/MDdesign1" target="_blank"
+       class="link-card flex items-center gap-4 p-4 rounded-2xl fade-in stagger-2 bg-white/10 border border-white/10">
+      <svg class="w-10 h-10 text-blue-400" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M9.9 16.2l-.4 4c.6 0 .9-.3 1.2-.6l2.8-2.7 5.8 4.3c1.1.6 1.9.3 2.2-1l4-18.7h0c.4-1.7-.6-2.3-1.6-1.9L1.2 9.5C-.5 10.2-.5 11.2.9 11.6l5.6 1.7L19.5 5.6c.6-.4 1.2-.2.8.2"/>
+      </svg>
+      <div class="flex-1 text-left">
+        <div class="font-semibold">Telegram</div>
+        <div class="text-sm opacity-70">Join our channel</div>
+      </div>
+      <div class="opacity-50">›</div>
+    </a>
+
+    <a href="https://www.facebook.com/mddesign1" target="_blank"
+       class="link-card flex items-center gap-4 p-4 rounded-2xl fade-in stagger-3 bg-white/10 border border-white/10">
+      <svg class="w-10 h-10 text-blue-500" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M22 12a10 10 0 10-11.5 9.9v-7h-2.4V12h2.4V9.8c0-2.4 1.4-3.7 3.6-3.7 1 0 2 .2 2 .2v2.2h-1.1c-1.1 0-1.5.7-1.5 1.4V12h2.6l-.4 2.9h-2.2v7A10 10 0 0022 12"/>
+      </svg>
+      <div class="flex-1 text-left">
+        <div class="font-semibold">Facebook</div>
+        <div class="text-sm opacity-70">Follow our page</div>
+      </div>
+      <div class="opacity-50">›</div>
+    </a>
+
+    <a href="tel:0910259048" 
+       class="link-card flex items-center gap-4 p-4 rounded-2xl fade-in stagger-4 bg-white/10 border border-white/10 cursor-pointer">
+      <svg class="w-10 h-10 text-green-400" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.9.6.6 0 1 .4 1 1V21c0 .6-.4 1-1 1C10.3 22 2 13.7 2 3c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.4.2 2.7.6 3.9.1.4 0 .8-.3 1.1l-2.2 2.8z"/>
+      </svg>
+      <div class="flex-1 text-left">
+        <div class="font-semibold">Contact Us</div>
+        <div class="text-sm opacity-70">0910 259 048</div>
+      </div>
+      <div class="opacity-50">›</div>
+    </a>
+
+  </div>
+</div>
+</body>
+</html>
